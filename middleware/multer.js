@@ -10,7 +10,7 @@ if (!fs.existsSync(uploadPath)) {
 
 const storage = multer.diskStorage({
   destination: function (req, file, callback) {
-    callback(null, uploadPath); // Save files in /uploads
+    callback(null, uploadPath); 
   },
   filename: function (req, file, callback) {
     const uniqueName = Date.now() + "-" + Math.round(Math.random() * 1e9);
